@@ -1,0 +1,16 @@
+langchain>=1.0
+langchain-openai
+langchain-community
+langchain-experimental
+langchain-tavily
+langchain-text-splitters
+langchain-mcp-adapters
+langgraph>=1.0
+langgraph-cli[inmem]
+mcp[cli]
+ddgs
+pypdf
+python-dotenv
+streamlit
+pydantic>=2
+pytest

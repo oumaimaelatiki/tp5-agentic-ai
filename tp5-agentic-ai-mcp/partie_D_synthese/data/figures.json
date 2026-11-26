@@ -1,0 +1,26 @@
+[
+  {
+    "figure_id": "Figure 3",
+    "source": "px200_manuel.md",
+    "page": 12,
+    "caption": "Pictogramme de bourrage papier",
+    "description": "Voyant orange clignotant lentement avec le pictogramme d'une feuille coincée dans des rouleaux : bourrage papier.",
+    "photo_refs": ["img_px200_01"]
+  },
+  {
+    "figure_id": "Figure 4",
+    "source": "px200_manuel.md",
+    "page": 12,
+    "caption": "Pictogramme d'erreur de cartouche",
+    "description": "Voyant rouge clignotant rapidement avec une goutte d'encre barrée : cartouche absente ou défectueuse.",
+    "photo_refs": []
+  },
+  {
+    "figure_id": "Figure 5",
+    "source": "px200_manuel.md",
+    "page": 31,
+    "caption": "Remplacement de la cartouche",
+    "description": "Schéma du capot avant ouvert avec la flèche indiquant d'appuyer sur la cartouche pour la libérer.",
+    "photo_refs": []
+  }
+]
